@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+}
+main section {
+  height: 100%;
+  flex-grow: 1;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+main section:nth-child(1) {
+  background-image: url(https://i.pinimg.com/736x/3f/f8/4d/3ff84d5d1669403d534195431ec58c6c.jpg);
+  background-position: center;
+  background-size: cover;
+  transition: all ease 0.8s;
+}
+main section:nth-child(1):hover {
+  flex-grow: 2;
+}
+main section:nth-child(2) {
+  background-image: url(https://i.pinimg.com/736x/00/85/9b/00859be4425aa85e54bd59a3c807d59b.jpg);
+  background-position: center;
+  background-size: cover;
+  transition: all ease 0.8s;
+}
+main section:nth-child(2):hover {
+  flex-grow: 2;
+}
+main section:nth-child(3) {
+  background-image: url(https://i.pinimg.com/1200x/07/11/5e/07115ec682ad704982d9d89030fc9026.jpg);
+  background-position: center;
+  background-size: cover;
+  transition: all ease 0.8s;
+}
+main section:nth-child(3):hover {
+  flex-grow: 2;
+}
+main section:nth-child(4) {
+  background-image: url(https://i.pinimg.com/736x/90/51/ff/9051ff1bd13f81c16227d2f07f7d3081.jpg);
+  background-position: center;
+  background-size: cover;
+  transition: all ease 0.8s;
+}
+main section:nth-child(4):hover {
+  flex-grow: 2;
+}
+main section:nth-child(5) {
+  background-image: url(https://i.pinimg.com/1200x/a5/5d/60/a55d60b4ae652572f7cff0387f9f11a4.jpg);
+  background-position: center;
+  background-size: cover;
+  transition: all ease 0.8s;
+}
+main section:nth-child(5):hover {
+  flex-grow: 2;
+}/*# sourceMappingURL=style.css.map */

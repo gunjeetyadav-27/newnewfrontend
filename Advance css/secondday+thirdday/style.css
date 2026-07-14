@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+  background-color: beige;
+}
+
+@keyframes changebg{
+  from{
+    background-color: rgb(15, 193, 104);
+  }
+
+  to{
+    background-color: crimson;
+  }
+}
+
+.box{
+  height: 400px;
+  width: 400px;
+  border-radius: 50px;
+  animation: changebg 4s infinite alternate;
+}

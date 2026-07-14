@@ -1,0 +1,155 @@
+@font-face {
+  font-family: apple;
+  src: url(sf-pro-text_regular.woff2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+ 
+}
+
+
+#nav{
+  height:50px;
+  width:100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+ 
+  background-color: #171719;
+
+}
+#nav h3{
+  color: rgb(255, 255, 255);
+  font-weight: 300;
+  font-family: apple;
+  
+}
+
+
+ #center{
+  height: 80%;
+  width: 100%;
+  padding: 55px;
+  text-align: center;
+  background-color: #000000;
+  background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_mediumtall.jpg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+
+ } 
+#center h2{
+  color: white;
+  font-size: 60px;
+  font-family: apple;
+}
+#center h5{
+  color: white;
+  font-weight: 200;
+  font-size: 25px;
+  font-family: apple;
+ 
+}
+
+#links{
+  padding: 15px;
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  gap: 20px;
+
+
+}
+#learn{
+  font-size: 20px;
+  color: white;
+  padding: 13px 22px;
+  background-color: #0077ED;
+  border: none;
+  border-radius: 45px;
+  font-family: apple;
+}
+
+    /* font-size: 20px;
+  color: white;
+  padding: 13px 22px;
+  background-color: #000000;
+  border: 40px;
+  border-color: #0077ED;
+  border-radius: 45px;
+  font-family: apple; */
+  #buy {
+  font-size: 20px;
+  color: white;
+  padding: 13px 22px;
+  background-color: #000000;
+  border: 2px solid #0077ED; /* ✅ correct syntax */
+  border-radius: 45px;
+  font-family: apple;
+}
+#buy:hover{
+  background-color: #0077ED;
+}
+#next1 {
+  height: 70vh;
+  width: 100%;
+  display: flex;
+  padding:12px;
+  gap: 12px;
+}
+ .left{
+  height: 100%;
+  width: 100%;
+  background-image: url(https://www.apple.com/in/home/promos/diwali-2025/images/diwali25_promo_large_2x.png);
+  background-position: center ;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+ }
+ .right{
+   height: 100%;
+  width: 100%;
+  background-image: url(https://www.apple.com/v/home/ci/images/promos/iphone-air/promo_iphone_air__gesd0y6oqxym_large_2x.jpg);
+  background-position: center ;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+ }
+ h6{
+  width: 100%;
+   color: rgb(0, 0, 0);
+  font-size: 40px;
+  font-family: apple;
+ }
+
+ #text{
+text-align: center;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* align-items: center; */
+  width: 100%;
+  /* padding-top:40%; */
+ }
+ p{
+  font-size: 18px;
+ }
+
+
+
+
+
+

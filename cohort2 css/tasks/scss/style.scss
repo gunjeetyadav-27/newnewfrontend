@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  padding: 10px;
+  // grid-template-columns: 1fr 20% 20% 20%;
+  // grid-template-rows: 60% 1fr;
+  grid-template-areas:
+    "section1 section1 section2 section2 section2"
+    "section1 section1 section2 section2 section2"
+    "section1 section1 section2 section2 section2"
+    "section1 section1 section3 section4 section5"
+    "section1 section1 section3 section4 section5";
+
+  // Common section styles
+  #section1, #section2, #section3, #section4, #section5 {
+    background-image: url("Screenshot 2025-10-11 001813.png");
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+  }
+
+  // Individual styles
+  #section1 {
+    grid-area: section1;
+    border: 10px solid white;
+  }
+
+  #section2 {
+    grid-area: section2;
+    border: 10px solid white;
+  }
+
+  #section3 {
+    grid-area: section3;
+    border: 10px solid white;
+  }
+
+  #section4 {
+    grid-area: section4;
+    border: 10px solid white;
+  }
+
+  #section5 {
+    grid-area: section5;
+    border: 10px solid white;
+  }
+}

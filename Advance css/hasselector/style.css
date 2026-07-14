@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  background-color: rgb(30, 30, 30);
+  
+}
+.box1{
+  display: flex;
+  gap: 10px;
+  border: 3px solid white;
+}
+.box2{
+    display: flex;
+  gap: 10px;
+  border: 3px solid white;
+}
+.box{
+  height: 200px;
+  width: 200px;
+  border-radius: 10px;
+  transition: all 0.3s linear;
+  
+}
+
+.red{
+  background-color: rgb(218, 2, 2);
+}
+
+.blue{
+  background-color: rgb(4, 36, 153);
+}
+.green{
+  background-color: rgb(6, 193, 87);
+}
+
+body:has(.green:hover) .green:hover{
+  background-color: yellow;
+}
+

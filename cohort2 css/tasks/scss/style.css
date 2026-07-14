@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  padding: 10px;
+  grid-template-areas: "section1 section1 section2 section2 section2" "section1 section1 section2 section2 section2" "section1 section1 section2 section2 section2" "section1 section1 section3 section4 section5" "section1 section1 section3 section4 section5";
+}
+main #section1, main #section2, main #section3, main #section4, main #section5 {
+  background-image: url("Screenshot 2025-10-11 001813.png");
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+}
+main #section1 {
+  grid-area: section1;
+  border: 10px solid white;
+}
+main #section2 {
+  grid-area: section2;
+  border: 10px solid white;
+}
+main #section3 {
+  grid-area: section3;
+  border: 10px solid white;
+}
+main #section4 {
+  grid-area: section4;
+  border: 10px solid white;
+}
+main #section5 {
+  grid-area: section5;
+  border: 10px solid white;
+}/*# sourceMappingURL=style.css.map */

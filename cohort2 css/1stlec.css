@@ -1,0 +1,13 @@
+@font-face {
+  font-family: gillroy;
+  src: url(./Gilroy-Black.ttf);
+  /* font same folder m hona chaiye dusre folder se nhi hota mtlb ./../ krke nhi hota import */
+}
+h1{
+  font-size: 15px;
+  font-family: gillroy;
+  font-weight: 100;
+  font-style: italic;
+  text-align: center;
+  text-transform: lowercase;
+}

@@ -1,0 +1,16 @@
+Custom Css Variables
+
+1.:root iske andar koi bg color wagera property nhi jaati 
+
+uske andar variable create kroge
+variable will be created by using (--)
+[ex->
+:root{ --red:red
+}
+
+.box{
+  height:100px
+  width:100px;
+  background-color:var(--red)
+}]
+

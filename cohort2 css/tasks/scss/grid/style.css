@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+    background-color: #7baefb;
+}
+
+.grid{
+  background-color: #7baefb;
+  height: 100%;
+ max-width: 1200px;;
+  display: grid;
+  padding: 24px 16px;
+  gap: 1rem;
+  grid-template-areas: "box1"
+                       "box2"
+                       "box2"
+                       "box2"
+                       "box3"
+                       "box3";
+}
+#box1{
+  grid-area: box1;
+  background-color: #4F8EEC;
+}
+
+#box2{
+  grid-area: box2;
+  background-color: #0A1E3C;
+}
+
+#box3{
+  grid-area: box3;
+  background-color: #005C79;
+}
+  
+@media screen and (width>1200px){
+  .grid{
+    padding: 52px 120px;
+    margin: 0 auto;
+    
+      grid-template-areas:"box1 box1 box1 box1 box3"
+                          "box1 box1 box1 box1 box3"
+                          "box2 box2 box2 box2 box3"
+                          "box2 box2 box2 box2 box3"
+                          "box2 box2 box2 box2 box3"
+
+  }}
+  @media screen and (width<1200px) and (width>450px){
+  .grid{
+    padding: 56px 60px;
+    margin: 0 auto;
+    
+      grid-template-areas:"box1 box1 box3"
+                           "box2 box2 box3"
+                           "box2 box2 box3"
+                           "box2 box2 box3";
+
+  }
+
+  }
+
